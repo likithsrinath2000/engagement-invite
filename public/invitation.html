@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Likith &amp; Ruthu — Engagement · 3 December 2026</title>
+    <script>
+      const target = new URL("./", location.href);
+      const params = new URLSearchParams(location.search);
+      for (const name of ["from", "lang"]) {
+        const value = params.get(name);
+        if (value) target.searchParams.set(name, value);
+      }
+      target.hash = location.hash;
+      location.replace(target.href);
+    </script>
+    <noscript><meta http-equiv="refresh" content="0;url=./"></noscript>
+  </head>
+  <body>
+    <p><a href="./">Open Likith &amp; Ruthu’s engagement invitation.</a></p>
+  </body>
+</html>
